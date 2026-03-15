@@ -1,0 +1,7 @@
+services:
+  tictactoe:
+    build: .
+    container_name: tictactoe-frontend
+    restart: always
+    ports:
+      - "80:80"
